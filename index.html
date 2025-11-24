@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Text Sequence One-Time</title>
+
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(to bottom right, rgb(255, 115, 0), rgb(195, 0, 255) );
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        position: relative;
+        width: 800px;
+        height: 400px;
+        overflow: hidden;
+    }
+
+    .text {
+        position: absolute;
+        font-style: italic;
+        font-weight: bold;
+        color: rgb(255, 255, 255);
+        opacity: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 80px;
+        animation: showOnce 3s forwards;
+    }
+
+    /* Auto-delay for each line */
+    /* Every next line appears 3 seconds after the previous */
+    .text:nth-child(1)  { animation-delay: -1s; }
+    .text:nth-child(2)  { animation-delay: 2s; }
+    .text:nth-child(3)  { animation-delay: 5s; }
+    .text:nth-child(4)  { animation-delay: 8s; }
+    .text:nth-child(5)  { animation-delay: 11s; }
+    .text:nth-child(6)  { animation-delay: 14s; }
+    .text:nth-child(7)  { animation-delay: 17s; }
+    .text:nth-child(8)  { animation-delay: 20s; }
+    .text:nth-child(9)  { animation-delay: 23s; }
+    .text:nth-child(10) { animation-delay: 26s; }
+    .text:nth-child(11) { animation-delay: 29s; }
+    .text:nth-child(12) { animation-delay: 32s; }
+    .text:nth-child(13) { animation-delay: 35s; }
+    .text:nth-child(14) { animation-delay: 38s; }
+    .text:nth-child(15) { animation-delay: 41s; }
+
+    @keyframes showOnce {
+        0%   { opacity: 0; transform: translateY(20px); }
+        20%  { opacity: 1; transform: translateY(0); }
+        80%  { opacity: 1; transform: translateY(0); }
+        100% { opacity: 0; transform: translateY(-20px); }
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="text">Welcome to My Website</div>
+    <div class="text">Nambidor nambike ulskolilla</div>
+    <div class="text">That’s ok parvagilla</div>
+    <div class="text">Namagiro niyath elrigu erodilla</div>
+    <div class="text">That’s ok parvagilla</div>
+    <div class="text">Watch ede olle time yaak bartilla</div>
+    <div class="text">That’s ok parvagilla</div>
+    <div class="text">Devaru nam kade kanne bidtilla</div>
+    <div class="text">That’s ok parvagilla</div>
+    <div class="text">That’s ok parvagilla</div>
+    <div class="text">That’s ok parvagilla</div>
+    <div class="text">That’s ok parvagilla</div>
+    <div class="text"></div>
+    <div class="text"></div>
+    <div class="text"></div>
+</div>
+
+</body>
+</html>
